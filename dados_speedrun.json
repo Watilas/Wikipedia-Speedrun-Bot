@@ -1,0 +1,232 @@
+[
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Coconut",
+        "link_alvo": "https://en.wikipedia.org/wiki/Golf",
+        "tempo_total": 26.807486900000185,
+        "tempo_medio_links": 5.361497380000037,
+        "n_links": 5,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+        "link_alvo": "https://en.wikipedia.org/wiki/Nile",
+        "tempo_total": 8.8344847999997,
+        "tempo_medio_links": 2.944828266666567,
+        "n_links": 3,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+        "link_alvo": "https://en.wikipedia.org/wiki/Michael_Jackson",
+        "tempo_total": 31.547988199999963,
+        "tempo_medio_links": 3.9434985249999954,
+        "n_links": 8,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Continent",
+        "link_alvo": "https://en.wikipedia.org/wiki/Galaxy",
+        "tempo_total": 14.245032699999683,
+        "tempo_medio_links": 2.8490065399999365,
+        "n_links": 5,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Japan",
+        "link_alvo": "https://en.wikipedia.org/wiki/Tom_Cruise",
+        "tempo_total": 26.266741400000683,
+        "tempo_medio_links": 4.377790233333447,
+        "n_links": 6,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/North_Korea",
+        "link_alvo": "https://en.wikipedia.org/wiki/Ariana_Grande",
+        "tempo_total": 77.05165959999977,
+        "tempo_medio_links": 2.5683886533333253,
+        "n_links": 30,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Grande",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Hurricane_Katrina",
+        "link_alvo": "https://en.wikipedia.org/wiki/Russia",
+        "tempo_total": 6.507354400000622,
+        "tempo_medio_links": 3.253677200000311,
+        "n_links": 2,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Venus",
+        "link_alvo": "https://en.wikipedia.org/wiki/Cancer",
+        "tempo_total": 52.368403800000124,
+        "tempo_medio_links": 4.028338753846163,
+        "n_links": 13,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "link_alvo": "https://en.wikipedia.org/wiki/Sirius",
+        "tempo_total": 43.321076000000176,
+        "tempo_medio_links": 3.094362571428584,
+        "n_links": 14,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Lunar_eclipse",
+        "link_alvo": "https://en.wikipedia.org/wiki/Atlantic_Ocean",
+        "tempo_total": 28.603757799999585,
+        "tempo_medio_links": 4.086251114285655,
+        "n_links": 7,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+        "link_alvo": "https://en.wikipedia.org/wiki/Himalayas",
+        "tempo_total": 6.330972100000508,
+        "tempo_medio_links": 3.165486050000254,
+        "n_links": 2,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Israel",
+        "link_alvo": "https://en.wikipedia.org/wiki/Balkans",
+        "tempo_total": 10.828639400000611,
+        "tempo_medio_links": 5.414319700000306,
+        "n_links": 2,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+        "link_alvo": "https://en.wikipedia.org/wiki/Justin_Bieber",
+        "tempo_total": 91.03675889999977,
+        "tempo_medio_links": 3.0345586299999923,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Grande",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+        "link_alvo": "https://en.wikipedia.org/wiki/World_War_II",
+        "tempo_total": 20.335425600000235,
+        "tempo_medio_links": 3.389237600000039,
+        "n_links": 6,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Ted_Bundy",
+        "link_alvo": "https://en.wikipedia.org/wiki/Amazon_River",
+        "tempo_total": 12.385267699999531,
+        "tempo_medio_links": 3.0963169249998828,
+        "n_links": 4,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Eminem",
+        "link_alvo": "https://en.wikipedia.org/wiki/Climate_change",
+        "tempo_total": 16.82173580000017,
+        "tempo_medio_links": 5.607245266666723,
+        "n_links": 3,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio",
+        "link_alvo": "https://en.wikipedia.org/wiki/China",
+        "tempo_total": 8.26192970000011,
+        "tempo_medio_links": 4.130964850000055,
+        "n_links": 2,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Tsunami",
+        "link_alvo": "https://en.wikipedia.org/wiki/Minecraft",
+        "tempo_total": 21.01096470000084,
+        "tempo_medio_links": 2.626370587500105,
+        "n_links": 8,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Jay-Z",
+        "link_alvo": "https://en.wikipedia.org/wiki/Doom_(franchise)",
+        "tempo_total": 110.67522149999968,
+        "tempo_medio_links": 3.6891740499999894,
+        "n_links": 30,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/India",
+        "link_alvo": "https://en.wikipedia.org/wiki/Vietnam_War",
+        "tempo_total": 18.888453900000968,
+        "tempo_medio_links": 4.722113475000242,
+        "n_links": 4,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+        "link_alvo": "https://en.wikipedia.org/wiki/India",
+        "tempo_total": 5.700150999999096,
+        "tempo_medio_links": 2.850075499999548,
+        "n_links": 2,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Himalayas",
+        "link_alvo": "https://en.wikipedia.org/wiki/Jay-Z",
+        "tempo_total": 21.430106899999373,
+        "tempo_medio_links": 3.571684483333229,
+        "n_links": 6,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Star_Wars",
+        "link_alvo": "https://en.wikipedia.org/wiki/Ted_Bundy",
+        "tempo_total": 49.61814889999914,
+        "tempo_medio_links": 3.307876593333276,
+        "n_links": 15,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    }
+]

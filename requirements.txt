@@ -1,0 +1,12 @@
+beautifulsoup4==4.15.0
+requests==2.34.2
+pandas==3.0.3
+numpy==2.5.1
+matplotlib==3.11.1
+seaborn==0.13.2
+sentence-transformers==5.6.0
+transformers==5.13.0
+torch==2.12.1
+lxml==6.1.1
+html5lib==1.1
+Pillow==12.3.0
