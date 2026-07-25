@@ -180,6 +180,6 @@ def gerar_graficos(arquivo_json="dados_speedrun.json"):
     
 # --- ÁREA DE TESTE---    
 if __name__ == "__main__":
-    #executar_testes_em_lote(numero_de_partidas=50)
+    #executar_testes_em_lote(numero_de_partidas=100)
     gerar_graficos()
 
