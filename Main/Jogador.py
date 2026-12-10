@@ -42,7 +42,7 @@ def _extrair_contexto_alvo(conteudo_alvo) -> str:
     return f"{nome_alvo}. {primeiro_paragrafo}"
 
 
-def jogador_speedrun(url_atual, url_alvo, limite_passos=30, tradutor=None, delay=1):
+def jogador_speedrun(url_atual, url_alvo, limite_passos=30, tradutor=None, delay: float = 1.0):
     tradutor = _obter_tradutor(tradutor)
 
     try:

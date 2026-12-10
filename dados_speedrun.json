@@ -1030,7 +1030,7 @@
         "Encontrado": true
     },
     {
-        "link_start": "https://en.wikipedia.org/wiki/Kylian_Mbapp\u00e9",
+        "link_start": "https://en.wikipedia.org/wiki/Kylian_Mbappé",
         "link_alvo": "https://en.wikipedia.org/wiki/Galaxy",
         "tempo_total": 92.48342910000065,
         "tempo_medio_links": 3.0827809700000217,
@@ -1221,7 +1221,7 @@
     },
     {
         "link_start": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
-        "link_alvo": "https://en.wikipedia.org/wiki/Marxism\u2013Leninism",
+        "link_alvo": "https://en.wikipedia.org/wiki/Marxism–Leninism",
         "tempo_total": 55.69126210000104,
         "tempo_medio_links": 3.712750806666736,
         "n_links": 15,
@@ -1258,5 +1258,745 @@
         "categoria_start": "Grande",
         "alvo_categoria": "Grande",
         "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Doom_(franchise)",
+        "link_alvo": "https://en.wikipedia.org/wiki/Linha_do_Douro",
+        "tempo_total": 77.47265270003118,
+        "tempo_medio_links": 2.582421756667706,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Haiti",
+        "link_alvo": "https://en.wikipedia.org/wiki/Linha_do_Douro",
+        "tempo_total": 67.30834049987607,
+        "tempo_medio_links": 2.2436113499958688,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/1979_European_Competition_for_Women%27s_Football",
+        "link_alvo": "https://en.wikipedia.org/wiki/Winter_solstice",
+        "tempo_total": 13.6994044999592,
+        "tempo_medio_links": 2.2832340833265334,
+        "n_links": 6,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Sports_in_Missouri",
+        "link_alvo": "https://en.wikipedia.org/wiki/Kim_Newcombe",
+        "tempo_total": 50.93894740007818,
+        "tempo_medio_links": 1.6979649133359394,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Conjunction_elimination",
+        "link_alvo": "https://en.wikipedia.org/wiki/2011_La_Manga_Cup",
+        "tempo_total": 56.3039508999791,
+        "tempo_medio_links": 1.8767983633326366,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Event_horizon",
+        "link_alvo": "https://en.wikipedia.org/wiki/Skathi_(moon)",
+        "tempo_total": 21.668379599926993,
+        "tempo_medio_links": 2.708547449990874,
+        "n_links": 8,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Chris_Maragos",
+        "link_alvo": "https://en.wikipedia.org/wiki/Band-bellied_owl",
+        "tempo_total": 78.21534450002946,
+        "tempo_medio_links": 2.607178150000982,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Hatsue_Yuasa",
+        "link_alvo": "https://en.wikipedia.org/wiki/Wigtown_Burghs_(UK_Parliament_constituency)",
+        "tempo_total": 81.00104380003177,
+        "tempo_medio_links": 2.700034793334392,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Carl_Bean",
+        "link_alvo": "https://en.wikipedia.org/wiki/1982%E2%80%9383_Winnipeg_Jets_season",
+        "tempo_total": 50.68888790020719,
+        "tempo_medio_links": 1.689629596673573,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Carl_Bean",
+        "link_alvo": "https://en.wikipedia.org/wiki/Event_horizon",
+        "tempo_total": 91.73045730008744,
+        "tempo_medio_links": 3.0576819100029144,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Event_horizon",
+        "link_alvo": "https://en.wikipedia.org/wiki/Dark_energy",
+        "tempo_total": 6.132167899981141,
+        "tempo_medio_links": 3.0660839499905705,
+        "n_links": 2,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/John_Henry_Hammond",
+        "link_alvo": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Haiti",
+        "tempo_total": 53.28406380000524,
+        "tempo_medio_links": 3.3302539875003276,
+        "n_links": 16,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Event_horizon",
+        "link_alvo": "https://en.wikipedia.org/wiki/Sports_in_Missouri",
+        "tempo_total": 20.794165099970996,
+        "tempo_medio_links": 2.5992706374963745,
+        "n_links": 8,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Saski_Baskonia_season",
+        "link_alvo": "https://en.wikipedia.org/wiki/Child_poverty_in_New_Zealand",
+        "tempo_total": 97.61685460014269,
+        "tempo_medio_links": 3.2538951533380898,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Warhammer_40,000",
+        "link_alvo": "https://en.wikipedia.org/wiki/George_L._Wellington",
+        "tempo_total": 92.67524529993534,
+        "tempo_medio_links": 3.089174843331178,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Catherine_Cusack",
+        "link_alvo": "https://en.wikipedia.org/wiki/Stan_Jones_(American_football)",
+        "tempo_total": 89.77284499979578,
+        "tempo_medio_links": 2.992428166659859,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Kandukuri_Veeresalingam",
+        "link_alvo": "https://en.wikipedia.org/wiki/Bruce_Lee",
+        "tempo_total": 28.961295400047675,
+        "tempo_medio_links": 3.6201619250059593,
+        "n_links": 8,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Justice_Annex",
+        "link_alvo": "https://en.wikipedia.org/wiki/Tsunami",
+        "tempo_total": 34.82855400000699,
+        "tempo_medio_links": 2.4877538571433564,
+        "n_links": 14,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/2011_La_Manga_Cup",
+        "link_alvo": "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1148)",
+        "tempo_total": 11.064354300033301,
+        "tempo_medio_links": 3.6881181000111005,
+        "n_links": 3,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/1979_European_Competition_for_Women%27s_Football",
+        "link_alvo": "https://en.wikipedia.org/wiki/Sodium",
+        "tempo_total": 57.61733169993386,
+        "tempo_medio_links": 2.880866584996693,
+        "n_links": 20,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/John_Henry_Hammond",
+        "link_alvo": "https://en.wikipedia.org/wiki/Jigglypuff",
+        "tempo_total": 70.18278410006315,
+        "tempo_medio_links": 2.3394261366687714,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Dashmesh_Regiment",
+        "link_alvo": "https://en.wikipedia.org/wiki/Dark_matter",
+        "tempo_total": 21.874083299888298,
+        "tempo_medio_links": 2.4304536999875888,
+        "n_links": 9,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/How_I_Met_Your_Mother",
+        "link_alvo": "https://en.wikipedia.org/wiki/First_Crusade",
+        "tempo_total": 19.924023100174963,
+        "tempo_medio_links": 2.846289014310709,
+        "n_links": 7,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Djezzy",
+        "link_alvo": "https://en.wikipedia.org/wiki/Death_of_Jeffrey_Epstein",
+        "tempo_total": 94.96197969978675,
+        "tempo_medio_links": 3.165399323326225,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Boxing_at_the_2010_Asian_Games_%E2%80%93_Men%27s_81_kg",
+        "link_alvo": "https://en.wikipedia.org/wiki/Galaxy",
+        "tempo_total": 72.02216949989088,
+        "tempo_medio_links": 2.400738983329696,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Band-bellied_owl",
+        "link_alvo": "https://en.wikipedia.org/wiki/KDFI",
+        "tempo_total": 32.57597210002132,
+        "tempo_medio_links": 2.326855150001523,
+        "n_links": 14,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Haiti",
+        "link_alvo": "https://en.wikipedia.org/wiki/Etchmiadzin_Cathedral",
+        "tempo_total": 9.997889899881557,
+        "tempo_medio_links": 2.499472474970389,
+        "n_links": 4,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Terashima_Munenori",
+        "link_alvo": "https://en.wikipedia.org/wiki/Bruce_Lee",
+        "tempo_total": 21.14549080003053,
+        "tempo_medio_links": 2.114549080003053,
+        "n_links": 10,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Mattachine_Midwest",
+        "link_alvo": "https://en.wikipedia.org/wiki/Prairie_Home,_Missouri",
+        "tempo_total": 76.9815245999489,
+        "tempo_medio_links": 2.5660508199982965,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Inline_skates",
+        "link_alvo": "https://en.wikipedia.org/wiki/Djezzy",
+        "tempo_total": 68.53731219982728,
+        "tempo_medio_links": 2.284577073327576,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1148)",
+        "link_alvo": "https://en.wikipedia.org/wiki/Midway,_Utah",
+        "tempo_total": 82.66833590017632,
+        "tempo_medio_links": 2.755611196672544,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Inline_skates",
+        "link_alvo": "https://en.wikipedia.org/wiki/Belgian_railway_line_54",
+        "tempo_total": 16.389626400079578,
+        "tempo_medio_links": 2.731604400013263,
+        "n_links": 6,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+        "link_alvo": "https://en.wikipedia.org/wiki/Midway,_Utah",
+        "tempo_total": 68.87359159998596,
+        "tempo_medio_links": 3.2796948380945694,
+        "n_links": 21,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Pixels_(2015_film)",
+        "link_alvo": "https://en.wikipedia.org/wiki/Dark_energy",
+        "tempo_total": 26.206640399992466,
+        "tempo_medio_links": 2.911848933332496,
+        "n_links": 9,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Kingdom_Hearts_Birth_by_Sleep",
+        "link_alvo": "https://en.wikipedia.org/wiki/Djezzy",
+        "tempo_total": 68.20605759997852,
+        "tempo_medio_links": 2.2735352533326174,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Kingdom_Hearts_Birth_by_Sleep",
+        "link_alvo": "https://en.wikipedia.org/wiki/1979_European_Competition_for_Women%27s_Football",
+        "tempo_total": 37.79154570004903,
+        "tempo_medio_links": 2.5194363800032686,
+        "n_links": 15,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/1966_United_States_House_of_Representatives_election_in_Delaware",
+        "link_alvo": "https://en.wikipedia.org/wiki/Ernest_L._Massad",
+        "tempo_total": 48.56676320009865,
+        "tempo_medio_links": 1.6188921066699549,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Geocentric_model",
+        "link_alvo": "https://en.wikipedia.org/wiki/1961%E2%80%9362_FK_Partizan_season",
+        "tempo_total": 80.39634999982081,
+        "tempo_medio_links": 2.6798783333273604,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Cinderella_(1997_film)",
+        "link_alvo": "https://en.wikipedia.org/wiki/Kandukuri_Veeresalingam",
+        "tempo_total": 77.24811720009893,
+        "tempo_medio_links": 2.574937240003298,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Keanu_Reeves",
+        "link_alvo": "https://en.wikipedia.org/wiki/Skathi_(moon)",
+        "tempo_total": 90.4067530001048,
+        "tempo_medio_links": 3.0135584333368266,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Dark_energy",
+        "link_alvo": "https://en.wikipedia.org/wiki/Charles_III",
+        "tempo_total": 6.704733999911696,
+        "tempo_medio_links": 2.2349113333038986,
+        "n_links": 3,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Katosi",
+        "link_alvo": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+        "tempo_total": 17.89391120010987,
+        "tempo_medio_links": 2.2367389000137337,
+        "n_links": 8,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Winter_solstice",
+        "link_alvo": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "tempo_total": 7.613013900117949,
+        "tempo_medio_links": 2.537671300039316,
+        "n_links": 3,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/John_Nicolella",
+        "link_alvo": "https://en.wikipedia.org/wiki/United_Kingdom",
+        "tempo_total": 5.708132599946111,
+        "tempo_medio_links": 1.9027108666487038,
+        "n_links": 3,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Hissatsu!_III_Ura_ka_Omote_ka",
+        "link_alvo": "https://en.wikipedia.org/wiki/Google",
+        "tempo_total": 6.544173399917781,
+        "tempo_medio_links": 1.6360433499794453,
+        "n_links": 4,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Ernest_L._Massad",
+        "link_alvo": "https://en.wikipedia.org/wiki/Eminem",
+        "tempo_total": 13.87259399984032,
+        "tempo_medio_links": 2.774518799968064,
+        "n_links": 5,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Hasanbeyli_inscription",
+        "link_alvo": "https://en.wikipedia.org/wiki/Eclipse",
+        "tempo_total": 23.403330700006336,
+        "tempo_medio_links": 3.900555116667723,
+        "n_links": 6,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/How_I_Met_Your_Mother",
+        "link_alvo": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "tempo_total": 23.186678800033405,
+        "tempo_medio_links": 2.8983348500041757,
+        "n_links": 8,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/NASCAR_on_TNN",
+        "link_alvo": "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
+        "tempo_total": 3.1589395999908447,
+        "tempo_medio_links": 1.5794697999954224,
+        "n_links": 2,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Linha_do_Douro",
+        "link_alvo": "https://en.wikipedia.org/wiki/Justin_Bieber",
+        "tempo_total": 28.24641630006954,
+        "tempo_medio_links": 3.5308020375086926,
+        "n_links": 8,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Can_We_Fix_It%3F",
+        "link_alvo": "https://en.wikipedia.org/wiki/Game_of_Thrones",
+        "tempo_total": 60.33194699999876,
+        "tempo_medio_links": 3.5489380588234565,
+        "n_links": 17,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Chihiro_Kaneko",
+        "link_alvo": "https://en.wikipedia.org/wiki/Americas",
+        "tempo_total": 8.969470900017768,
+        "tempo_medio_links": 1.494911816669628,
+        "n_links": 6,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Red_velvet_cake",
+        "link_alvo": "https://en.wikipedia.org/wiki/Uranus",
+        "tempo_total": 11.214721000054851,
+        "tempo_medio_links": 2.803680250013713,
+        "n_links": 4,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Traffic_(2000_film)",
+        "link_alvo": "https://en.wikipedia.org/wiki/Atlantis",
+        "tempo_total": 25.36772680003196,
+        "tempo_medio_links": 2.306156981821087,
+        "n_links": 11,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Death_of_Jeffrey_Epstein",
+        "link_alvo": "https://en.wikipedia.org/wiki/Volcano",
+        "tempo_total": 5.903809700161219,
+        "tempo_medio_links": 1.9679365667204063,
+        "n_links": 3,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Etchmiadzin_Cathedral",
+        "link_alvo": "https://en.wikipedia.org/wiki/Old_South_Meeting_House",
+        "tempo_total": 52.746721599949524,
+        "tempo_medio_links": 2.511748647616644,
+        "n_links": 21,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Corporate_Memphis",
+        "link_alvo": "https://en.wikipedia.org/wiki/Universe",
+        "tempo_total": 6.2800004000309855,
+        "tempo_medio_links": 2.093333466676995,
+        "n_links": 3,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+        "link_alvo": "https://en.wikipedia.org/wiki/Inline_skates",
+        "tempo_total": 83.78771589999087,
+        "tempo_medio_links": 2.792923863333029,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Medio",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Corporate_Memphis",
+        "link_alvo": "https://en.wikipedia.org/wiki/Fakhruddin_Ali_Ahmed",
+        "tempo_total": 68.89624439994805,
+        "tempo_medio_links": 2.296541479998268,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Medio",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "link_alvo": "https://en.wikipedia.org/wiki/Golf",
+        "tempo_total": 14.044516199966893,
+        "tempo_medio_links": 4.681505399988964,
+        "n_links": 3,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Eminem",
+        "link_alvo": "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cincinnati_Bearcats_men%27s_basketball_team",
+        "tempo_total": 69.55246930010617,
+        "tempo_medio_links": 2.318415643336872,
+        "n_links": 30,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/China",
+        "link_alvo": "https://en.wikipedia.org/wiki/2011_La_Manga_Cup",
+        "tempo_total": 65.65173920011148,
+        "tempo_medio_links": 2.1883913066703826,
+        "n_links": 30,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Game_of_Thrones",
+        "link_alvo": "https://en.wikipedia.org/wiki/George_L._Wellington",
+        "tempo_total": 74.35099610011093,
+        "tempo_medio_links": 2.4783665366703644,
+        "n_links": 30,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+        "link_alvo": "https://en.wikipedia.org/wiki/Sanlando_Springs,_Florida",
+        "tempo_total": 76.50170179991983,
+        "tempo_medio_links": 2.5500567266639944,
+        "n_links": 30,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Australia",
+        "link_alvo": "https://en.wikipedia.org/wiki/John_Henry_Hammond",
+        "tempo_total": 69.85540889995173,
+        "tempo_medio_links": 2.328513629998391,
+        "n_links": 30,
+        "categoria_start": "Grande",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Pixels_(2015_film)",
+        "link_alvo": "https://en.wikipedia.org/wiki/Cinderella_(1997_film)",
+        "tempo_total": 69.32151789986528,
+        "tempo_medio_links": 2.3107172633288426,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Medio",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Galaxy",
+        "link_alvo": "https://en.wikipedia.org/wiki/Atlantis",
+        "tempo_total": 155.1813579001464,
+        "tempo_medio_links": 5.17271193000488,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Medio",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Hannah_Yeoh",
+        "link_alvo": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Haiti",
+        "tempo_total": 21.95177870010957,
+        "tempo_medio_links": 3.1359683857299387,
+        "n_links": 7,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Harry_Potter",
+        "link_alvo": "https://en.wikipedia.org/wiki/John_Henry_Hammond",
+        "tempo_total": 61.870690000010654,
+        "tempo_medio_links": 2.0623563333336885,
+        "n_links": 30,
+        "categoria_start": "Medio",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/2023_Vissel_Kobe_season",
+        "link_alvo": "https://en.wikipedia.org/wiki/Horror_film",
+        "tempo_total": 23.19926040014252,
+        "tempo_medio_links": 2.5776956000158355,
+        "n_links": 9,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Malware",
+        "link_alvo": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "tempo_total": 20.993963700020686,
+        "tempo_medio_links": 2.332662633335632,
+        "n_links": 9,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Grande",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Terashima_Munenori",
+        "link_alvo": "https://en.wikipedia.org/wiki/Jigglypuff",
+        "tempo_total": 57.59439819981344,
+        "tempo_medio_links": 1.9198132733271147,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": false
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/Role-playing_game_theory",
+        "link_alvo": "https://en.wikipedia.org/wiki/Universe",
+        "tempo_total": 13.191832799930125,
+        "tempo_medio_links": 1.8845475428471608,
+        "n_links": 7,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Medio",
+        "Encontrado": true
+    },
+    {
+        "link_start": "https://en.wikipedia.org/wiki/1982%E2%80%9383_Winnipeg_Jets_season",
+        "link_alvo": "https://en.wikipedia.org/wiki/Carl_Bean",
+        "tempo_total": 63.79720789985731,
+        "tempo_medio_links": 2.1265735966619106,
+        "n_links": 30,
+        "categoria_start": "Pequeno",
+        "alvo_categoria": "Pequeno",
+        "Encontrado": false
     }
 ]
