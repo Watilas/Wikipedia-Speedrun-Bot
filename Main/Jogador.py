@@ -4,39 +4,64 @@ import numpy as np
 from Scraping import pegar_HTML, pegar_todos_links_validos
 from Empeddings import SBERT_Encoder
 
-def jogador_speedrun(url_atual, url_alvo, limite_passos=30):
-    #carregando o cerebro do nosso jogador
-    tradutor = SBERT_Encoder()
+_TRADUTOR_CACHE = None
 
-    # Usa a função para baixar a página de destino
-    conteudo_alvo = pegar_HTML(url_alvo, delay=1)
-    
-    # Extrai o título 
+
+def _obter_tradutor(tradutor=None):
+    global _TRADUTOR_CACHE
+    if tradutor is not None:
+        return tradutor
+    if _TRADUTOR_CACHE is None:
+        _TRADUTOR_CACHE = SBERT_Encoder()
+    return _TRADUTOR_CACHE
+
+
+def _normalizar_url(href: str) -> str:
+    href = href.split("#", 1)[0]
+    if href.startswith("//"):
+        return "https:" + href
+    if href.startswith("/wiki/"):
+        return "https://en.wikipedia.org" + href
+    return href
+
+
+def _extrair_contexto_alvo(conteudo_alvo) -> str:
     titulo_h1 = conteudo_alvo.find(id="firstHeading")
-    nome_alvo = titulo_h1.text if titulo_h1 else "Unknown Target"
-    
+    nome_alvo = titulo_h1.get_text(strip=True) if titulo_h1 else "Unknown Target"
 
-    # Extrai o primeiro parágrafo de resumo
     primeiro_paragrafo = ""
-    main_content = conteudo_alvo.select_one("div.mw-content-ltr.mw-parser-output")
-    
+    main_content = conteudo_alvo.find("div", id="mw-content-text") or conteudo_alvo.find(id="bodyContent")
+
     if main_content:
-        # Pega todos os parágrafos diretos da página
-        paragrafos = main_content.find_all("p")
-        for p in paragrafos:
+        for p in main_content.find_all("p"):
             texto_p = p.get_text(strip=True)
-            if len(texto_p) > 20: 
+            if len(texto_p) > 20:
                 primeiro_paragrafo = texto_p
                 break
-                
-    # Criando o contexto final do nosso alvo
-    texto_alvo_completo = f"{nome_alvo}. {primeiro_paragrafo}"
+
+    return f"{nome_alvo}. {primeiro_paragrafo}"
+
+
+def jogador_speedrun(url_atual, url_alvo, limite_passos=30, tradutor=None, delay=1):
+    tradutor = _obter_tradutor(tradutor)
+
+    try:
+        conteudo_alvo, url_alvo_real = pegar_HTML(url_alvo, return_url=True, delay=delay)
+    except Exception as e:
+        print(f"Erro ao acessar a página alvo: {e}")
+        return None, None, False
+
+    alvos_validos = {
+        _normalizar_url(url_alvo).lower(),
+        _normalizar_url(url_alvo_real).lower(),
+    }
+
+    texto_alvo_completo = _extrair_contexto_alvo(conteudo_alvo)
     print("-" * 50)
     print(f"O alvo é:\n'{texto_alvo_completo[:200]}...'")
     print("-" * 50)
-    
-    # Faz o encode usando a sua função matemática[cite: 1]
-    alvo_emb = tradutor.encode(texto_alvo_completo) #[cite: 1]
+
+    alvo_emb = tradutor.encode(texto_alvo_completo)
 
     visitados = set()
     passos = 0
@@ -44,96 +69,73 @@ def jogador_speedrun(url_atual, url_alvo, limite_passos=30):
     print("\n🚀 Iniciando o Speedrun!")
     print("-" * 50)
 
-    # Iniciando o cronômetro oficial do speedrun
     tempo_inicio = time.perf_counter()
 
-    while True:
-        # Verificação do Limite de Passos
-        if passos >= limite_passos:
-            tempo_fim = time.perf_counter()
-            tempo_total = tempo_fim - tempo_inicio
-            print(f"Limite de {limite_passos} passos atingido! O bot se perdeu.")
-            return passos, tempo_total, False
-        
+    while passos < limite_passos:
         passos += 1
         print(f"\n[{passos}] | Lendo página: {url_atual}")
 
-        visitados.add(url_atual)
-
-        #Baixando a URL
         try:
-            conteudo_html = pegar_HTML(url_atual, delay=1)
+            conteudo_html, url_real = pegar_HTML(url_atual, return_url=True, delay=delay)
         except Exception as e:
-            tempo_fim = time.perf_counter()
-            tempo_total = tempo_fim - tempo_inicio
+            tempo_total = time.perf_counter() - tempo_inicio
             print(f"Erro ao acessar a página: {e}")
             return passos, tempo_total, False
 
-        # Usando a função para extrair os dicionários de links válidos
+        url_atual_norm = _normalizar_url(url_atual).lower()
+        url_real_norm = _normalizar_url(url_real).lower()
+        visitados.add(url_atual_norm)
+        visitados.add(url_real_norm)
+
+        # Caso um redirecionamento já tenha levado direto ao alvo
+        if url_real_norm in alvos_validos:
+            tempo_total = time.perf_counter() - tempo_inicio
+            print("-" * 50)
+            print(f"🎉 VITÓRIA! Alvo alcançado em {passos} passos ({tempo_total:.2f}s).")
+            return passos, tempo_total, True
+
         links_extraidos = pegar_todos_links_validos(conteudo_html)
         urls_para_clicar = []
         textos_para_analise = []
-        
-        for item in links_extraidos:
-            href_cru = item['href']
-            
-            # 4. Tratamento de URL
-            if href_cru.startswith("//"):
-                url_completa = "https:" + href_cru
+        visto_na_pagina = set()
 
-            elif href_cru.startswith("/wiki/"):
-                url_completa = "https://en.wikipedia.org" + href_cru
-                
-            else:
-                url_completa = href_cru
-                
-            
-            # Filtro de segurança: só analisamos links que ainda não visitamos
-            if url_completa not in visitados:
+        for item in links_extraidos:
+            url_completa = _normalizar_url(item["href"])
+            url_norm = url_completa.lower()
+
+            # Checagem imediata de vitória antes de processar o resto da página ou rodar SBERT
+            if url_norm in alvos_validos:
+                tempo_total = time.perf_counter() - tempo_inicio
+                tempo_medio = tempo_total / passos
+                print("-" * 50)
+                print(f"🎉 VITÓRIA! Encontramos o link alvo em {passos} passos!")
+                print(f"⏱️ Tempo total: {tempo_total:.2f} segundos")
+                print(f"📊 Tempo médio por página: {tempo_medio:.2f} segundos")
+                print(f"🔗 Link final alcançado: {url_alvo_real}")
+                return passos, tempo_total, True
+
+            if url_norm not in visitados and url_norm not in visto_na_pagina:
+                visto_na_pagina.add(url_norm)
                 urls_para_clicar.append(url_completa)
-            
-            # Pegamos o texto ou contexto para o bot analisar
-                contexto_do_texto = item.get('contexto', item['texto'])
-                textos_para_analise.append(contexto_do_texto)
-        
-        # Verificando Beco Sem Saída
+                textos_para_analise.append(item.get("contexto", item["texto"]))
+
         if not urls_para_clicar:
-            tempo_fim = time.perf_counter()
-            tempo_total = tempo_fim - tempo_inicio
+            tempo_total = time.perf_counter() - tempo_inicio
             print("Beco sem saída! Não há links novos para explorar.")
             return passos, tempo_total, False
 
-        urls_minusculas = [url.lower() for url in urls_para_clicar]
-        #testando se nosso jogador já está no link certo
-        if url_alvo.lower() in urls_minusculas:
-            # Parando o cronômetro
-            tempo_fim = time.perf_counter()
-            tempo_total = tempo_fim - tempo_inicio
-
-            # Calculando a média de tempo por página
-            tempo_medio = tempo_total / passos
-
-            print("-" * 50)
-            print(f"🎉 VITÓRIA! Encontramos o link alvo em {passos} passos!")
-            print(f"⏱️ Tempo total: {tempo_total:.2f} segundos")
-            print(f"📊 Tempo médio por página: {tempo_medio:.2f} segundos")
-            print(f"🔗 Link final alcançado: {url_alvo}")
-            return passos, tempo_total, True
-        
-        #calculando o alvo mais perto do nosso link atual
         links_emb = tradutor.encode(textos_para_analise)
         distancias = tradutor.calcular_distancia(alvo_emb, links_emb)
-        
-        # Encontra a posição do link com a menor distância
-        melhor_indice = np.argmin(distancias)
-        
-        url_escolhida = urls_para_clicar[melhor_indice]
+        melhor_indice = int(np.argmin(distancias))
+        url_atual = urls_para_clicar[melhor_indice]
 
-        url_atual = url_escolhida
+    tempo_total = time.perf_counter() - tempo_inicio
+    print(f"Limite de {limite_passos} passos atingido! O bot se perdeu.")
+    return passos, tempo_total, False
 
-# --- ÁREA DE TESTE---
+
 if __name__ == "__main__":
-    INICIO = "https://en.wikipedia.org/wiki/John_F._Kennedy"
-    ALVO = "https://en.wikipedia.org/wiki/Muhammad_Ali"
+    INICIO = "https://en.wikipedia.org/wiki/Potato"
+    ALVO = "https://en.wikipedia.org/wiki/Barack_Obama"
 
     jogador_speedrun(INICIO, ALVO)

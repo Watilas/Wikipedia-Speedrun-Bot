@@ -1,110 +1,122 @@
+import time
+from typing import Literal, overload
 import requests
 from bs4 import BeautifulSoup
-import time
 
-url = "https://en.wikipedia.org/wiki/Georgia_Tech_Center_for_Music_Technology"
-headers = {
-    "Acess-Control-Allow-Origin": "*",
+try:
+    import lxml  # noqa: F401
+    HTML_PARSER = "lxml"
+except ImportError:
+    HTML_PARSER = "html.parser"
 
-    "Acess-Control-Allow-Methods": "GET",
-
-    "Acess-Control-Allow-Max-Age": "3600",
-
-    "User-Agent": "Mozilla/5.0 (x11, ubuntu; Linux x86_64; rv:52.0) Gecko/20100101 Firefox/52.0",
+HEADERS = {
+    "User-Agent": "WikipediaSpeedrunBot/1.0 (Academic/Portfolio Project; Python requests)"
 }
 
-palavras_ruins = ["File:","Template:","Category:","Help:","Wikipedia:", "Special:", "(disambiguation)", "redlink=1"]
+PALAVRAS_RUINS = (
+    "File:",
+    "Template:",
+    "Category:",
+    "Help:",
+    "Wikipedia:",
+    "Special:",
+    "(disambiguation)",
+    "redlink=1",
+)
 
- # função para pegar os HTML da Wikipedia
-def pegar_HTML(url, return_url=False, delay=1):
-    #diminuir o numero request para a página
-    time.sleep(delay)
+# Reutiliza conexões TCP/TLS entre requisições (Keep-Alive)
+_SESSION = requests.Session()
+_SESSION.headers.update(HEADERS)
 
-    # Pega o arquivo HTML do Wikipedia
+
+@overload
+def pegar_HTML(url: str, return_url: Literal[False] = False, delay: float = 1) -> BeautifulSoup: ...
+
+
+@overload
+def pegar_HTML(url: str, return_url: Literal[True], delay: float = 1) -> tuple[BeautifulSoup, str]: ...
+
+
+def pegar_HTML(url: str, return_url: bool = False, delay: float = 1):
+    if delay > 0:
+        time.sleep(delay)
+
     try:
-        response = requests.get(url, headers=headers, timeout=15)
+        response = _SESSION.get(url, timeout=15)
         response.raise_for_status()
     except Exception as e:
         print(f"\nErro ao acessar a página: {e}")
         raise e
 
-    conteudo = BeautifulSoup(response.text, "html.parser")
+    conteudo = BeautifulSoup(response.text, HTML_PARSER)
 
     if return_url:
-        # procura a URL "real"
         tag_canonica = conteudo.find("link", {"rel": "canonical"})
+        href = tag_canonica.get("href") if tag_canonica else None
+        url_real = str(href) if href else response.url
+        return conteudo, url_real
 
-        if tag_canonica and tag_canonica.get('href'):           
-            return conteudo, tag_canonica['href']
-        else:
-            return conteudo
     return conteudo
 
-def link_limpo(link):
-    #testa se o link é valido
-    for palavra_chave in palavras_ruins:
-        if palavra_chave in link:
-            return False    
-    return True
 
-            
-def pegar_todos_links_validos(conteudo_txt, contexto=20):
-    main = conteudo_txt.find(id="bodyContent")
-    if not main:
-        main = conteudo_txt
+def link_limpo(link: str) -> bool:
+    return not any(palavra in link for palavra in PALAVRAS_RUINS)
+
+
+def pegar_todos_links_validos(conteudo_txt: BeautifulSoup, contexto: int = 300):
+    main = conteudo_txt.find(id="bodyContent") or conteudo_txt
 
     links = []
-    visto = set() 
-    todos_os_links = main.find_all("a")
-    
-    # Contadores para sabermos onde os links estão morrendo
-    morreu_no_href = 0
-    morreu_na_rota = 0
-    morreu_na_palavra_ruim = 0
-    
-    for a in todos_os_links:
-        href = a.get("href")
-        
-        # Filtro 1: Não tem href
+    visto = set()
+    parent_frases_cache: dict[int, list[str]] = {}
+
+    for a in main.find_all("a", href=True):
+        href_raw = a.get("href")
+        if not isinstance(href_raw, str):
+            continue
+
+        href = href_raw.split("#", 1)[0]
         if not href:
-            morreu_no_href += 1
             continue
-        
-        # Filtro 2: Não é rota da wiki
-        valido = (
-            href.startswith('/wiki/') or 
-            href.startswith('//en.wikipedia.org/wiki/') or 
-            href.startswith('https://en.wikipedia.org/wiki/')
-        )
-        if not valido:
-            morreu_na_rota += 1
+
+        if not (
+            href.startswith("/wiki/")
+            or href.startswith("//en.wikipedia.org/wiki/")
+            or href.startswith("https://en.wikipedia.org/wiki/")
+        ):
             continue
-            
-        # Filtro 3: Palavras ruins ou duplicado
+
         if href in visto or not link_limpo(href):
-            morreu_na_palavra_ruim += 1
             continue
-            
+
         texto_link = a.get_text(strip=True)
-        
-        # Filtro Oculto: O link não tem texto (é uma imagem, por exemplo)
         if not texto_link:
             continue
-            
-        item = {
-            'href': href,
-            'texto': texto_link,
-        }
 
-        # Extração de contexto com segurança
-        if a.parent:
-            frases = a.parent.get_text(strip=False).split(".")
-            for frase in frases:
-                if item['texto'] in frase:
-                    item['contexto'] = " ".join(frase.split())
-                    break
-        
-        links.append(item)
         visto.add(href)
-        
+        item = {"href": href, "texto": texto_link}
+
+        parent = a.parent
+        if parent is not None:
+            pid = id(parent)
+            frases = parent_frases_cache.get(pid)
+            if frases is None:
+                frases = parent.get_text(strip=False).split(".")
+                parent_frases_cache[pid] = frases
+
+            for frase in frases:
+                if texto_link in frase:
+                    texto_limpo = " ".join(frase.split())
+                    if len(texto_limpo) > contexto:
+                        pos = texto_limpo.find(texto_link)
+                        if pos == -1:
+                            texto_limpo = texto_limpo[:contexto]
+                        else:
+                            inicio = max(0, pos - contexto // 2)
+                            texto_limpo = texto_limpo[inicio : inicio + contexto]
+                    item["contexto"] = texto_limpo
+                    break
+
+        links.append(item)
+
     return links
